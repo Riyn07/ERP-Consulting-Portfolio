@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="320" viewBox="0 0 1440 320" role="img" aria-labelledby="title desc">
+<title id="title">ERP Consulting System</title><desc id="desc">Full-stack enterprise application, collaborative development case study.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c192c"/><stop offset="1" stop-color="#173956"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8cbbd9" stroke-opacity=".10"/></pattern></defs>
+<rect width="1440" height="320" rx="18" fill="url(#bg)"/><rect width="1440" height="320" rx="18" fill="url(#grid)"/>
+<rect x="55" y="46" width="5" height="226" rx="2.5" fill="#55b6e8"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="83" y="72" fill="#9bd5f7" font-size="17" font-weight="bold" letter-spacing="3">SOFTWARE ENGINEERING / PROJECT SHOWCASE</text>
+<text x="80" y="142" fill="#f5f9ff" font-size="57" font-weight="bold">ERP Consulting System</text>
+<text x="83" y="183" fill="#c9dbea" font-size="24">Projects, commercial operations and resource management</text>
+<text x="83" y="235" fill="#9bd5f7" font-size="17" font-weight="bold" letter-spacing="1">LARAVEL   /   PHP   /   JAVASCRIPT   /   SQL</text>
+<text x="83" y="266" fill="#c9dbea" font-size="15">Collaborative development · Private source code</text></g>
+<g transform="translate(1110 53)" stroke="#70c2ed" stroke-width="2.5" fill="none"><rect x="0" y="0" width="250" height="214" rx="15" fill="#17354e"/><path d="M125 49V82M65 82H185M65 82V116M185 82V116M65 155H185M125 155V180" stroke-opacity=".65"/><rect x="85" y="25" width="80" height="29" rx="6" fill="#2a6489"/><rect x="27" y="116" width="76" height="39" rx="6" fill="#28536e"/><rect x="147" y="116" width="76" height="39" rx="6" fill="#28536e"/><rect x="91" y="180" width="68" height="15" rx="5" fill="#70c2ed" stroke="none"/></g></svg>
